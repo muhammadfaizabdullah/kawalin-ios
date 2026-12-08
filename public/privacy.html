@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Kawalin</title>
+  <style>
+    :root {
+      --bg: #F6F6F4;
+      --surface: #FFFFFF;
+      --ink: #141413;
+      --muted: #5C5C57;
+      --border: #E5E5E0;
+      --brand: #DC2626;
+      --brand-soft: #FEF2F2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.2px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #2B2B28;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: var(--bg);
+      border-left: 4px solid var(--brand);
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .lang-divider {
+      margin: 36px 0 24px;
+      border: none;
+      border-top: 2px dashed var(--border);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    code {
+      background: #F0F0EC;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Kebijakan Privasi / Privacy Policy</span>
+    <h1>Kawalin — Alarm Kedatangan Komuter</h1>
+    <p class="meta">
+      ID Aplikasi: <code>id.kawalin.app</code> &middot; Berlaku mulai: 8 Desember 2026
+    </p>
+
+    <div class="highlight">
+      <strong>Ringkasan Utama:</strong> Kawalin memproses koordinat lokasi Anda <strong>100% secara lokal di perangkat Anda</strong> untuk menghitung jarak ke stasiun atau halte tujuan. Kami <strong>tidak</strong> mengumpulkan, mengirim, menyimpan di server, menjual, atau membagikan data lokasi maupun data pribadi Anda kepada pihak ketiga mana pun.
+    </div>
+
+    <h2>1. Informasi yang Kami Akses dan Tujuannya</h2>
+    <p>Untuk menjalankan fungsi utama sebagai alarm kedatangan transportasi umum Jabodetabek (KRL, MRT, LRT, dan TransJakarta), Kawalin memerlukan izin perangkat berikut:</p>
+    <ul>
+      <li><strong>Lokasi Akurat &amp; Lokasi Latar Belakang (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code>):</strong> Digunakan semata-mata untuk menghitung jarak geofencing (Haversine) secara offline di perangkat Anda dan membunyikan alarm saat Anda mendekati stasiun/halte tujuan atau transit, termasuk saat layar ponsel terkunci atau aplikasi berada di latar belakang.</li>
+      <li><strong>Layanan Latar Depan (<code>FOREGROUND_SERVICE_LOCATION</code>):</strong> Menampilkan notifikasi aktif selama alarm perjalanan berjalan agar sistem Android tidak menghentikan pemantauan jarak. Layanan ini langsung berhenti begitu alarm selesai atau dibatalkan.</li>
+      <li><strong>Notifikasi &amp; Getar (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>, <code>WAKE_LOCK</code>):</strong> Digunakan untuk membunyikan alarm, menggetarkan perangkat, dan menampilkan pemberitahuan kedatangan.</li>
+      <li><strong>Pemilihan File Audio Lokal (Opsional):</strong> Jika Anda memilih nada alarm kustom dari perangkat Anda, file tersebut hanya dibaca secara lokal di perangkat dan tidak pernah diunggah ke internet. Kawalin <strong>tidak</strong> menggunakan mikrofon atau merekam audio.</li>
+    </ul>
+
+    <h2>2. Pengolahan &amp; Penyimpanan Data</h2>
+    <ul>
+      <li><strong>Pemrosesan Lokal:</strong> Seluruh perhitungan jarak GPS dilakukan secara langsung di CPU perangkat Anda. Koordinat GPS bersifat sementara (<em>ephemeral</em>) dan tidak pernah dikirim ke server pengembang.</li>
+      <li><strong>Preferensi Lokal:</strong> Rute favorit, radius alarm, dan pilihan nada alarm disimpan hanya di penyimpanan internal perangkat Anda (<em>AsyncStorage</em>). Anda dapat menghapusnya kapan saja di dalam aplikasi atau dengan mencopot (<em>uninstall</em>) aplikasi.</li>
+      <li><strong>Peta Interaktif:</strong> Tampilan peta pada aplikasi hanya memuat ubin peta publik sesuai wilayah rute tanpa mengirim identitas pribadi Anda.</li>
+    </ul>
+
+    <h2>3. Pembagian Data dengan Pihak Ketiga &amp; Iklan</h2>
+    <p>Kawalin <strong>tidak</strong> menayangkan iklan, <strong>tidak</strong> menggunakan SDK pelacakan iklan, dan <strong>tidak</strong> membagikan atau menjual data pengguna kepada pihak ketiga mana pun.</p>
+
+    <h2>4. Kontrol &amp; Hak Pengguna</h2>
+    <p>Anda memiliki kendali penuh atas izin aplikasi dan dapat mencabut izin lokasi atau notifikasi kapan saja melalui menu <strong>Pengaturan Perangkat &rarr; Aplikasi &rarr; Kawalin &rarr; Izin</strong>.</p>
+
+    <h2>5. Privasi Anak</h2>
+    <p>Kawalin tidak secara khusus menargetkan anak-anak di bawah usia 13 tahun dan tidak mengumpulkan informasi pribadi apa pun dari pengguna dari segala usia.</p>
+
+    <h2>6. Perubahan Kebijakan Privasi</h2>
+    <p>Kami dapat memperbarui Kebijakan Privasi ini sewaktu-waktu apabila terdapat penambahan fitur atau penyesuaian kebijakan platform. Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal pembaruan terbaru.</p>
+
+    <h2>7. Hubungi Kami</h2>
+    <p>Jika Anda memiliki pertanyaan terkait Kebijakan Privasi ini, silakan hubungi pengembang Kawalin melalui email yang tertera pada halaman resmi aplikasi <strong>Kawalin</strong> di Google Play Store.</p>
+
+    <hr class="lang-divider" />
+
+    <span class="badge">English Summary</span>
+    <h2>Privacy Policy Summary (Kawalin — <code>id.kawalin.app</code>)</h2>
+    <p>
+      Kawalin is a commuter arrival alarm application for Greater Jakarta public transit (KRL, MRT, LRT, and TransJakarta).
+      <strong>Foreground and Background Location</strong> permissions are used exclusively for on-device offline geofencing distance calculations so the arrival or transit alarm can ring even when your screen is locked or the app is in the background.
+    </p>
+    <p>
+      All location data is processed <strong>100% locally on your device</strong> in an ephemeral manner and is <strong>never</strong> transmitted to developer servers, sold, or shared with third parties. Saved routes and alarm sound preferences are stored locally on your device only. Kawalin does not show ads, does not record audio, and does not collect personal data.
+    </p>
+
+    <footer>
+      &copy; 2026 Kawalin &middot; Sahabat Perjalanan Jabodetabek
+    </footer>
+  </main>
+</body>
+</html>

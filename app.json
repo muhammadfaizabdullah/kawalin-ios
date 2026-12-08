@@ -1,25 +1,115 @@
 {
   "expo": {
-    "name": "nextstop",
-    "slug": "nextstop",
+    "name": "Kawalin",
+    "slug": "kawalin",
+    "scheme": "kawalin",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F6F4",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "id.kawalin.app",
+      "buildNumber": "1",
+      "icon": "./assets/ios-icon.png",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIBackgroundModes": [
+          "location",
+          "audio"
+        ],
+        "NSLocationWhenInUseUsageDescription": "Kawalin memakai lokasi Anda untuk menghitung jarak ke stasiun atau halte tujuan.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Kawalin membutuhkan akses lokasi latar belakang untuk membunyikan alarm saat Anda mendekati stasiun atau halte tujuan, meskipun layar terkunci.",
+        "NSLocationAlwaysUsageDescription": "Kawalin membutuhkan akses lokasi latar belakang untuk membunyikan alarm saat Anda mendekati stasiun atau halte tujuan, meskipun layar terkunci."
+      }
     },
     "android": {
+      "package": "id.kawalin.app",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png"
       },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION",
+        "VIBRATE",
+        "WAKE_LOCK",
+        "POST_NOTIFICATIONS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_LOCATION",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
       "predictiveBackGestureEnabled": false
+    },
+    "androidNavigationBar": {
+      "backgroundColor": "#FFFFFF",
+      "barStyle": "dark-content"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Kawalin memakai lokasi Anda untuk menghitung jarak ke stasiun atau halte tujuan.",
+          "locationAlwaysAndWhenInUsePermission": "Kawalin membutuhkan akses lokasi latar belakang untuk membunyikan alarm saat Anda mendekati stasiun atau halte tujuan, meskipun layar terkunci.",
+          "locationAlwaysPermission": "Kawalin membutuhkan akses lokasi latar belakang untuk membunyikan alarm saat Anda mendekati stasiun atau halte tujuan, meskipun layar terkunci.",
+          "motionUsagePermission": false,
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#141413"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6dfbc210-d141-45e3-9a5e-0a191461b872"
+      }
     }
   }
 }

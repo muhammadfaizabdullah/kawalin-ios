@@ -1,0 +1,726 @@
+{
+  "happy": {
+    "id": "happy",
+    "text": "Mantap! Alarm berhasil diaktifkan!",
+    "durationMs": 3594,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 70,
+        "viseme": "SMILE",
+        "amp": 0.25
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.58
+      },
+      {
+        "timeMs": 280,
+        "viseme": "SMILE",
+        "amp": 0.26
+      },
+      {
+        "timeMs": 350,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 420,
+        "viseme": "REST",
+        "amp": 0.04
+      },
+      {
+        "timeMs": 1330,
+        "viseme": "OPEN",
+        "amp": 0.5
+      },
+      {
+        "timeMs": 1610,
+        "viseme": "SMILE",
+        "amp": 0.35
+      },
+      {
+        "timeMs": 1680,
+        "viseme": "ROUND",
+        "amp": 0.52
+      },
+      {
+        "timeMs": 1750,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 1890,
+        "viseme": "ROUND",
+        "amp": 0.53
+      },
+      {
+        "timeMs": 1960,
+        "viseme": "SMILE",
+        "amp": 0.28
+      },
+      {
+        "timeMs": 2030,
+        "viseme": "OPEN",
+        "amp": 0.54
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "SMILE",
+        "amp": 0.24
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "OPEN",
+        "amp": 0.61
+      },
+      {
+        "timeMs": 2310,
+        "viseme": "ROUND",
+        "amp": 0.56
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "SMILE",
+        "amp": 0.18
+      },
+      {
+        "timeMs": 2660,
+        "viseme": "OPEN",
+        "amp": 0.55
+      },
+      {
+        "timeMs": 2730,
+        "viseme": "ROUND",
+        "amp": 0.49
+      },
+      {
+        "timeMs": 2800,
+        "viseme": "REST",
+        "amp": 0.09
+      },
+      {
+        "timeMs": 3500,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 3594,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "alarm_active": {
+    "id": "alarm_active",
+    "text": "Siap! Aku akan menemanimu sampai tujuan.",
+    "durationMs": 3834,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.32
+      },
+      {
+        "timeMs": 420,
+        "viseme": "REST",
+        "amp": 0.02
+      },
+      {
+        "timeMs": 1330,
+        "viseme": "OPEN",
+        "amp": 0.92
+      },
+      {
+        "timeMs": 1470,
+        "viseme": "ROUND",
+        "amp": 0.41
+      },
+      {
+        "timeMs": 1540,
+        "viseme": "OPEN",
+        "amp": 1
+      },
+      {
+        "timeMs": 1890,
+        "viseme": "ROUND",
+        "amp": 0.59
+      },
+      {
+        "timeMs": 1960,
+        "viseme": "OPEN",
+        "amp": 0.62
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "ROUND",
+        "amp": 0.64
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "OPEN",
+        "amp": 0.52
+      },
+      {
+        "timeMs": 2310,
+        "viseme": "ROUND",
+        "amp": 0.39
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "OPEN",
+        "amp": 0.69
+      },
+      {
+        "timeMs": 2940,
+        "viseme": "ROUND",
+        "amp": 0.55
+      },
+      {
+        "timeMs": 3010,
+        "viseme": "OPEN",
+        "amp": 0.29
+      },
+      {
+        "timeMs": 3080,
+        "viseme": "REST",
+        "amp": 0.03
+      },
+      {
+        "timeMs": 3710,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 3834,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "shouting": {
+    "id": "shouting",
+    "text": "Awas! Tujuanmu sudah dekat!",
+    "durationMs": 2843,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 70,
+        "viseme": "WIDE",
+        "amp": 0.74
+      },
+      {
+        "timeMs": 280,
+        "viseme": "OPEN",
+        "amp": 0.45
+      },
+      {
+        "timeMs": 490,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 1190,
+        "viseme": "OPEN",
+        "amp": 0.42
+      },
+      {
+        "timeMs": 1260,
+        "viseme": "ROUND",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 1330,
+        "viseme": "WIDE",
+        "amp": 0.92
+      },
+      {
+        "timeMs": 1610,
+        "viseme": "OPEN",
+        "amp": 0.5
+      },
+      {
+        "timeMs": 1680,
+        "viseme": "ROUND",
+        "amp": 0.46
+      },
+      {
+        "timeMs": 1750,
+        "viseme": "WIDE",
+        "amp": 0.65
+      },
+      {
+        "timeMs": 1890,
+        "viseme": "ROUND",
+        "amp": 0.55
+      },
+      {
+        "timeMs": 1960,
+        "viseme": "WIDE",
+        "amp": 0.85
+      },
+      {
+        "timeMs": 2030,
+        "viseme": "OPEN",
+        "amp": 0.32
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "ROUND",
+        "amp": 0.38
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "REST",
+        "amp": 0.02
+      },
+      {
+        "timeMs": 2730,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 2843,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "wakeup": {
+    "id": "wakeup",
+    "text": "Bangun! Sebentar lagi sampai, jangan sampai kelewatan!",
+    "durationMs": 4944,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.83
+      },
+      {
+        "timeMs": 560,
+        "viseme": "REST",
+        "amp": 0.02
+      },
+      {
+        "timeMs": 1400,
+        "viseme": "OPEN",
+        "amp": 0.23
+      },
+      {
+        "timeMs": 1470,
+        "viseme": "ROUND",
+        "amp": 0.46
+      },
+      {
+        "timeMs": 1540,
+        "viseme": "OPEN",
+        "amp": 0.34
+      },
+      {
+        "timeMs": 1680,
+        "viseme": "ROUND",
+        "amp": 0.47
+      },
+      {
+        "timeMs": 1750,
+        "viseme": "OPEN",
+        "amp": 0.62
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "ROUND",
+        "amp": 0.41
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "OPEN",
+        "amp": 0.39
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "REST",
+        "amp": 0.11
+      },
+      {
+        "timeMs": 2450,
+        "viseme": "OPEN",
+        "amp": 0.55
+      },
+      {
+        "timeMs": 2520,
+        "viseme": "ROUND",
+        "amp": 0.57
+      },
+      {
+        "timeMs": 2590,
+        "viseme": "REST",
+        "amp": 0.08
+      },
+      {
+        "timeMs": 3010,
+        "viseme": "OPEN",
+        "amp": 0.5
+      },
+      {
+        "timeMs": 3150,
+        "viseme": "ROUND",
+        "amp": 0.59
+      },
+      {
+        "timeMs": 3220,
+        "viseme": "OPEN",
+        "amp": 0.6
+      },
+      {
+        "timeMs": 3360,
+        "viseme": "ROUND",
+        "amp": 0.4
+      },
+      {
+        "timeMs": 3430,
+        "viseme": "OPEN",
+        "amp": 0.84
+      },
+      {
+        "timeMs": 3780,
+        "viseme": "ROUND",
+        "amp": 0.49
+      },
+      {
+        "timeMs": 3850,
+        "viseme": "OPEN",
+        "amp": 0.49
+      },
+      {
+        "timeMs": 3990,
+        "viseme": "ROUND",
+        "amp": 0.57
+      },
+      {
+        "timeMs": 4060,
+        "viseme": "OPEN",
+        "amp": 0.35
+      },
+      {
+        "timeMs": 4200,
+        "viseme": "REST",
+        "amp": 0.02
+      },
+      {
+        "timeMs": 4830,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 4944,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "angry": {
+    "id": "angry",
+    "text": "Hei! Jangan sampai kelewatan lagi!",
+    "durationMs": 3349,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 280,
+        "viseme": "REST",
+        "amp": 0.03
+      },
+      {
+        "timeMs": 1120,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 1190,
+        "viseme": "WIDE",
+        "amp": 0.98
+      },
+      {
+        "timeMs": 1330,
+        "viseme": "OPEN",
+        "amp": 0.58
+      },
+      {
+        "timeMs": 1470,
+        "viseme": "ROUND",
+        "amp": 0.43
+      },
+      {
+        "timeMs": 1540,
+        "viseme": "WIDE",
+        "amp": 0.7
+      },
+      {
+        "timeMs": 1680,
+        "viseme": "OPEN",
+        "amp": 0.17
+      },
+      {
+        "timeMs": 1750,
+        "viseme": "WIDE",
+        "amp": 0.73
+      },
+      {
+        "timeMs": 1820,
+        "viseme": "OPEN",
+        "amp": 0.43
+      },
+      {
+        "timeMs": 1890,
+        "viseme": "ROUND",
+        "amp": 0.41
+      },
+      {
+        "timeMs": 1960,
+        "viseme": "OPEN",
+        "amp": 0.56
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "WIDE",
+        "amp": 0.75
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "OPEN",
+        "amp": 0.34
+      },
+      {
+        "timeMs": 2310,
+        "viseme": "ROUND",
+        "amp": 0.55
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "WIDE",
+        "amp": 1
+      },
+      {
+        "timeMs": 2450,
+        "viseme": "OPEN",
+        "amp": 0.24
+      },
+      {
+        "timeMs": 2590,
+        "viseme": "REST",
+        "amp": 0.05
+      },
+      {
+        "timeMs": 3220,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 3349,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "confused": {
+    "id": "confused",
+    "text": "Tujuanmu yang mana, nih?",
+    "durationMs": 3269,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 420,
+        "viseme": "ROUND",
+        "amp": 0.64
+      },
+      {
+        "timeMs": 490,
+        "viseme": "OPEN",
+        "amp": 0.61
+      },
+      {
+        "timeMs": 630,
+        "viseme": "ROUND",
+        "amp": 0.43
+      },
+      {
+        "timeMs": 700,
+        "viseme": "OPEN",
+        "amp": 0.37
+      },
+      {
+        "timeMs": 1330,
+        "viseme": "REST",
+        "amp": 0.03
+      },
+      {
+        "timeMs": 1750,
+        "viseme": "OPEN",
+        "amp": 0.45
+      },
+      {
+        "timeMs": 1890,
+        "viseme": "ROUND",
+        "amp": 0.44
+      },
+      {
+        "timeMs": 1960,
+        "viseme": "OPEN",
+        "amp": 0.63
+      },
+      {
+        "timeMs": 2100,
+        "viseme": "ROUND",
+        "amp": 0.51
+      },
+      {
+        "timeMs": 2170,
+        "viseme": "OPEN",
+        "amp": 0.49
+      },
+      {
+        "timeMs": 2310,
+        "viseme": "REST",
+        "amp": 0.11
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "OPEN",
+        "amp": 0.25
+      },
+      {
+        "timeMs": 2450,
+        "viseme": "REST",
+        "amp": 0.08
+      },
+      {
+        "timeMs": 3150,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 3269,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  },
+  "celebrate": {
+    "id": "celebrate",
+    "text": "Yeay! Kamu berhasil sampai tujuan!",
+    "durationMs": 3504,
+    "keyframes": [
+      {
+        "timeMs": 0,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 70,
+        "viseme": "SMILE",
+        "amp": 0.21
+      },
+      {
+        "timeMs": 140,
+        "viseme": "OPEN",
+        "amp": 0.56
+      },
+      {
+        "timeMs": 210,
+        "viseme": "ROUND",
+        "amp": 0.62
+      },
+      {
+        "timeMs": 280,
+        "viseme": "SMILE",
+        "amp": 0.21
+      },
+      {
+        "timeMs": 350,
+        "viseme": "REST",
+        "amp": 0.01
+      },
+      {
+        "timeMs": 1190,
+        "viseme": "OPEN",
+        "amp": 0.49
+      },
+      {
+        "timeMs": 1470,
+        "viseme": "ROUND",
+        "amp": 0.41
+      },
+      {
+        "timeMs": 1540,
+        "viseme": "OPEN",
+        "amp": 0.71
+      },
+      {
+        "timeMs": 2380,
+        "viseme": "SMILE",
+        "amp": 0.14
+      },
+      {
+        "timeMs": 2520,
+        "viseme": "ROUND",
+        "amp": 0.41
+      },
+      {
+        "timeMs": 2590,
+        "viseme": "OPEN",
+        "amp": 0.69
+      },
+      {
+        "timeMs": 2730,
+        "viseme": "REST",
+        "amp": 0.08
+      },
+      {
+        "timeMs": 3430,
+        "viseme": "REST",
+        "amp": 0
+      },
+      {
+        "timeMs": 3504,
+        "viseme": "REST",
+        "amp": 0
+      }
+    ]
+  }
+}
