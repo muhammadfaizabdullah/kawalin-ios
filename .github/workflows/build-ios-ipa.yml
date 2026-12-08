@@ -48,6 +48,31 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Patch ExpoModulesJSI for Xcode 26.3 Swift concurrency
+        run: |
+          node -e '
+            const fs = require("fs");
+            const p = "node_modules/expo-modules-jsi/apple/Sources/ExpoModulesJSI/Runtime/Values/JavaScriptObject.swift";
+            if (!fs.existsSync(p)) process.exit(0);
+            let s = fs.readFileSync(p, "utf8");
+            const old1 = "nonisolated(unsafe) let slot = buffer.baseAddress!";
+            const old2 = "try encode(JavaScriptValue.Slot(slot), runtime)";
+            if (s.includes(old1) && s.includes(old2)) {
+              s = s.replace(
+                old1,
+                "let slot = buffer.baseAddress!\n    let slotAddr = Int(bitPattern: slot)"
+              );
+              s = s.replace(
+                old2,
+                "let ptr = UnsafeMutablePointer<facebook.jsi.Value>(bitPattern: slotAddr)!\n        try encode(JavaScriptValue.Slot(ptr), runtime)"
+              );
+              fs.writeFileSync(p, s, "utf8");
+              console.log("Patched JavaScriptObject.swift successfully");
+            } else {
+              console.log("Pattern not found, skipping patch");
+            }
+          '
+
       - name: Expo prebuild iOS
         run: npx expo prebuild --platform ios --clean --no-install
 
