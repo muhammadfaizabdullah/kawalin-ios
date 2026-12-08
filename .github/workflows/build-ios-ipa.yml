@@ -2,10 +2,20 @@ name: Build iOS IPA (Unsigned)
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner (pakai intel jika arm64 sedang penuh)'
+        required: true
+        default: 'macos-15-intel'
+        type: choice
+        options:
+          - macos-15-intel
+          - macos-26-intel
+          - macos-latest
 
 jobs:
   build-ios-ipa:
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 60
 
     steps:
