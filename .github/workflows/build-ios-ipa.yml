@@ -4,23 +4,35 @@ on:
   workflow_dispatch:
     inputs:
       runner:
-        description: 'macOS runner (pakai intel jika arm64 sedang penuh)'
+        description: 'macOS runner (butuh macOS 26 / Xcode 26 untuk Swift 6.2)'
         required: true
-        default: 'macos-15-intel'
+        default: 'macos-26-intel'
         type: choice
         options:
-          - macos-15-intel
           - macos-26-intel
           - macos-latest
+          - macos-26
+          - macos-15-intel
 
 jobs:
   build-ios-ipa:
-    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
     timeout-minutes: 60
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Select latest Xcode (Swift 6.2+)
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          XCODE_APP=$(ls -d /Applications/Xcode_26*.app /Applications/Xcode_27*.app /Applications/Xcode.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -n "$XCODE_APP" ]; then
+            echo "Selecting $XCODE_APP"
+            sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          fi
+          xcodebuild -version
+          swift --version
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -48,10 +60,13 @@ jobs:
             -scheme "$SCHEME" \
             -configuration Release \
             -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
             -archivePath "$PWD/build/App.xcarchive" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
+            EXPANDED_CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
             archive
 
       - name: Package .ipa
