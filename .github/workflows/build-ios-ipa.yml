@@ -9,19 +9,19 @@ on:
   workflow_dispatch:
     inputs:
       runner:
-        description: 'macOS runner (butuh macOS 26 / Xcode 26 untuk Swift 6.2)'
+        description: 'macOS runner (macos-15-intel bebas antrean arm64 + pilih Xcode 26)'
         required: true
-        default: 'macos-26-intel'
+        default: 'macos-15-intel'
         type: choice
         options:
+          - macos-15-intel
+          - macos-15
           - macos-26-intel
           - macos-latest
-          - macos-26
-          - macos-15-intel
 
 jobs:
   build-ios-ipa:
-    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 60
 
     steps:
